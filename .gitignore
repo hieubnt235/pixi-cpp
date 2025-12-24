@@ -1,0 +1,6 @@
+.cache/
+.pixi/
+.xmake/
+build/
+compile_commands.json
+
